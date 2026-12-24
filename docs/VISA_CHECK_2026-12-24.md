@@ -47,7 +47,7 @@ validity, must have been used) are in each rule's note.
 | Passport | Destination | Was | Now |
 | --- | --- | --- | --- |
 | Pakistan | Georgia | e-visa with a US, UK, Schengen, Canadian, Australian or Japanese visa or permit | no visa, 90 days |
-| India | Egypt | visa on arrival with a US, UK, Schengen or UAE visa | e-visa: India's foreign ministry lists visa on arrival only for organised tour groups |
+| India | Egypt | visa on arrival with a US, UK, Schengen or UAE visa | e-visa, with a guarantee letter from an authorised Egyptian tourism company and a confirmed return ticket. [India's foreign ministry](https://www.mea.gov.in/vffin.htm) lists visa on arrival only for organised tour groups |
 | Nigeria | Saudi Arabia | any US, UK or Schengen residence | permanent residence only; UAE residence added |
 | South Africa | Morocco | held visas only | residence permits too, including the UAE; 30 days |
 | South Africa, Philippines, China | Japan | missing some residences | Australia added (and US, UK, Canada for the Philippines and China) |
@@ -68,6 +68,7 @@ validity, must have been used) are in each rule's note.
 
 ## Weaker spots in what was added
 
+- **Egypt's e-visa for Indians:** the guarantee letter is on India's foreign ministry page; the FAQ on Egypt's own portal doesn't mention it.
 - **The Bahamas:** the tourism ministry and two missions state the rule; the immigration department's page doesn't mention it.
 - **Costa Rica:** which passports need a visa comes from the October 2023 list; the November 2025 list couldn't be read.
 - **Italy and the K-ETA:** the notice extends the exemption for all currently exempt countries without naming Italy.

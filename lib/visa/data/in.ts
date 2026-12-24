@@ -589,9 +589,9 @@ export const INDIA_DESTINATIONS: DestinationRule[] = [
     region: "North Africa",
     base: "evisa",
     fee: "USD 30 (single entry)",
-    note: "Apply for the e-Visa at visa2egypt.gov.eg at least 7 days before departure. Passport valid 6+ months; carry the e-visa printout, a travel itinerary and hotel bookings. India's foreign ministry now lists visa on arrival only for organised tour groups, so don't count on it as an individual traveller.",
+    note: "Apply at visa2egypt.gov.eg at least 7 days before you leave; tourism only. India's foreign ministry says you must upload a guarantee letter from an authorised Egyptian tourism company and a confirmed return ticket. Passport valid 6+ months; carry the e-visa printout, itinerary and hotel bookings. Visa on arrival is only for organised tour groups.",
     source: "https://visa2egypt.gov.eg/eVisa/FAQ",
-    sourceLabel: "Egypt e-Visa portal (Ministry of Interior); visa on arrival: MEA (mea.gov.in)",
+    sourceLabel: "Egypt e-Visa portal (Ministry of Interior); guarantee letter, ticket and visa on arrival: India's Ministry of External Affairs (mea.gov.in)",
     lastReviewed: "2026-12-24",
   },
   {
