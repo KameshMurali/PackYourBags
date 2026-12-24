@@ -115,10 +115,10 @@ export const INDIA_EXTRA_DESTINATIONS: DestinationRule[] = [
     flag: "🇮🇪",
     region: "Europe",
     base: "visa-required",
-    note: "Visa required: apply online (AVATS) for a Short Stay 'C' visa up to 3 months before travel. Indians living in India can use a British-Irish Visa Scheme visa for both Ireland and the UK. If you first enter the UK on a UK short-stay visa you may visit Ireland without a separate visa (Short Stay Visa Waiver Programme).",
+    note: "Visa required: apply online (AVATS) for a Short Stay 'C' visa up to 3 months before travel. Indians living in India can use a British-Irish Visa Scheme visa for both Ireland and the UK. If you first enter the UK on a UK short-stay visa you may visit Ireland without a separate visa (Short Stay Visa Waiver Programme). It is only confirmed to 31 Dec 2026, so check that it still runs.",
     source: "https://www.irishimmigration.ie/coming-to-visit-ireland/short-stay-visa-waiver-programme/",
     sourceLabel: "Immigration Service Delivery, Ireland (FAQ: Coming to visit Ireland)",
-    lastReviewed: R,
+    lastReviewed: "2026-12-24",
   },
 
   // Africa

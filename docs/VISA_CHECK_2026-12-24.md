@@ -57,6 +57,23 @@ validity, must have been used) are in each rule's note.
 | Russia | China | visa-free to 31 Dec 2027 | to 31 Dec 2028 |
 | US, UK | Schengen Area | ETIAS "not yet in operation" | still not in operation; planned for April to June 2027 |
 
+## Rules that would have expired on 31 December 2026
+
+| Passport | Destination | What changed | Source |
+| --- | --- | --- | --- |
+| India | Malaysia | visa-free entry ends; a visa is needed from 1 Jan 2027 (now shown as e-visa) | [page](https://www.kln.gov.my/web/ind_new-delhi/post/-9) |
+| India | Ireland | travel on a UK visa is only confirmed to 31 Dec 2026; note now says so | [page](https://www.irishimmigration.ie/wp-content/uploads/2026/10/Irish-Short-Stay-Visa-Waiver-Programme-October-2026.pdf) |
+| Pakistan, Nigeria, Egypt, South Africa | North Macedonia | US, UK and Canadian visas never unlocked it here; the note no longer reads as current after 31 Dec | [page](https://mfa.gov.mk/en-GB/konzularni-uslugi/informacii-za-vlez-vo-rsm) |
+| China | Brazil | visa-free extended to 31 Dec 2028 | [page](https://www.gov.br/turismo/pt-br/assuntos/noticias/extensao-da-isencao-reciproca-de-vistos-entre-brasil-e-china-nota-conjunta-mtur-mre) |
+| China | Philippines | visa-free extended to 15 Jan 2028 | [press report of the ministry's statement](https://mb.com.ph/2026/11/23/dfa-extends-14-day-visa-free-entry-for-chinese-nationals-until-january-2028) |
+| China | South Korea | tour-group scheme extended to 31 Dec 2027 | [press report](https://en.edaily.co.kr/news/eda202611265122/) |
+| US, UK | Dominican Republic | shorter passport validity accepted to 31 Dec 2027 | [page](https://www.godominicanrepublic.com/travel/entry-requirements) |
+| Russia | South Korea | K-ETA exemption list now runs to 31 Dec 2027; Russia still not on it | Korean foreign ministry notice, 24 Nov 2026 |
+
+China's reduced visa fees for US and Nigerian applicants: extended to 31 Dec 2027 by the embassy in
+the UK, but no 2027 notice was found from the missions in the US or Nigeria, so the notes say only
+what those missions confirm.
+
 ## Not confirmed, so not on the site
 
 - **Egypt** for Pakistani, Nigerian and South African passports: the official visa-on-arrival portal shows its rules only inside an application.
@@ -77,7 +94,9 @@ validity, must have been used) are in each rule's note.
 
 ## Check again soon
 
-- **North Macedonia, 31 Dec 2026:** its rule for US, UK and Canadian visas ends. It has been renewed every year.
+- **North Macedonia, first week of January:** its rule for US, UK and Canadian visas covers 2026 only. It has been renewed every year; on 24 Dec no 2027 decision was published.
+- **Ireland, first week of January:** whether the UK-visa route for Indian passports is extended.
+- **China's visa fees, January:** notices from the missions in the US and Nigeria.
 - **Azerbaijan, 15 Feb 2027:** the rule for residents of the other Gulf states ends. The UAE rule has no end date.
 - **Armenia, 1 Jul 2027:** the residence-permit exemption ends.
 - **Schengen Area, spring 2027:** ETIAS start date.

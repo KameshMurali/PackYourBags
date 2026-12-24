@@ -220,7 +220,7 @@ export const NIGERIA_DESTINATIONS: DestinationRule[] = [
     flag: "🇨🇳",
     region: "East Asia",
     base: "visa-required",
-    fee: "NGN 10,500 single entry, NGN 15,750 double, NGN 21,000 (6-month multiple) or NGN 31,500 (1-year multiple), under a reduction policy running to 31 Dec 2026",
+    fee: "NGN 10,500 single entry, NGN 15,750 double, NGN 21,000 (6-month multiple) or NGN 31,500 (1-year multiple), reduced fees, confirmed in Nigeria to 31 Dec 2026",
     processingTime: "Normally 4 working days",
     note: "Visa required: only Nigerian diplomatic and official passports are visa-exempt (30 days). The embassy says Nigerian citizens applying for a tourist (L) visa must join a tourist group of more than 5 people with an invitation letter from an authorised travel agency in China. Apply at the China Visa Application Center.",
     source: "https://ng.china-embassy.gov.cn/eng/lsfw/zytz/202409/t20240906_11486896.htm",

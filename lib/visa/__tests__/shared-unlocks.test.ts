@@ -123,6 +123,8 @@ describe("what travellers see", () => {
     ["EG", "SA", { residence: "CA" }, "visa-required", undefined],
     ["IN", "UZ", { visas: ["US"] }, "visa-free", 30],
     ["IN", "UZ", { residence: "US" }, "evisa", undefined],
+    // Malaysia's visa-free entry for Indian passports ends on 31 Dec 2026.
+    ["IN", "MY", {}, "evisa", undefined],
     // India's foreign ministry no longer lists visa on arrival in Egypt for these visas.
     ["IN", "EG", { visas: ["US"] }, "evisa", undefined],
     ["RU", "ME", { visas: ["CA"] }, "visa-free", 30],

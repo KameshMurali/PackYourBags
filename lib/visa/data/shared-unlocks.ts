@@ -330,7 +330,7 @@ export const SHARED_UNLOCKS: readonly SharedUnlock[] = [
       {
         for: PK_NG_EG_ZA,
         base: "visa-required",
-        note: "{citizens} citizens need a visa, unless they hold an EU or Schengen residence permit or a multiple-entry Schengen visa. A temporary rule also accepts multiple-entry US, UK and Canadian visas until 31 Dec 2026; no extension had been announced on 24 Dec 2026, so check before you travel.",
+        note: "{citizens} citizens need a visa, unless they hold an EU or Schengen residence permit or a multiple-entry Schengen visa. Don't count on a US, UK or Canadian visa: the temporary rule that accepts them covers 2026 only, and no extension into 2027 had been published by 24 Dec 2026.",
       },
     ],
     unlocks: [

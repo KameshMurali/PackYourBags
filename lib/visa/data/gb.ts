@@ -110,10 +110,10 @@ export const UNITED_KINGDOM_DESTINATIONS: DestinationRule[] = [
     region: "Caribbean",
     base: "visa-free",
     days: 30,
-    note: "No visa for tourism for 30 days (extendable up to 120 days through Dominican Immigration). Fill in the online entry and exit form up to 7 days before arrival and keep the QR code. Show proof of onward or return travel. GOV.UK says that until 31 Dec 2026 a passport valid for your visit is enough; rules may change after.",
+    note: "No visa for tourism for 30 days (extendable up to 120 days through Dominican Immigration). Fill in the online entry and exit form up to 7 days before arrival and keep the QR code. Show proof of onward or return travel. Until 31 Dec 2027 a passport valid for your visit is enough for tourism, says the Dominican tourism ministry (GOV.UK still shows the earlier date, 31 Dec 2026).",
     source: "https://www.gov.uk/foreign-travel-advice/dominican-republic/entry-requirements",
-    sourceLabel: FCDO,
-    lastReviewed: R,
+    sourceLabel: `${FCDO}; passport validity from the Dominican Ministry of Tourism (godominicanrepublic.com)`,
+    lastReviewed: "2026-12-24",
   },
   {
     code: "JM",

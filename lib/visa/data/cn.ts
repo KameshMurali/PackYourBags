@@ -83,11 +83,11 @@ export const CHINA_DESTINATIONS: DestinationRule[] = [
     flag: "🇰🇷",
     region: "East Asia",
     base: "visa-required",
-    note: "Chinese ordinary passports need a visa to visit Korea. Narrow visa-free options exist: Jeju Island, transit programmes for people continuing to a third country, and a temporary 15-day scheme for Chinese tour groups via designated agencies (Justice Ministry plan: 29 Sep 2025 to 30 Jun 2026; media report an extension to 31 Dec 2026). Confirm with the Korean Embassy or an approved agency.",
+    note: "Chinese ordinary passports need a visa to visit Korea. Narrow visa-free options exist: Jeju Island, transit programmes for people continuing to a third country, and a temporary 15-day scheme for Chinese tour groups via designated agencies (started 29 Sep 2025; Korean media report the government has extended it to 31 Dec 2027). Confirm with the Korean Embassy or an approved agency.",
     source: "https://overseas.mofa.go.kr/cn-guangzhou-zh/wpge/m_96/contents.do",
     sourceLabel:
       "Ministry of Foreign Affairs of the Republic of Korea — Consulate General in Guangzhou, guide to visa-free entry to Korea; group-tour scheme period from the Ministry of Justice (moj.go.kr)",
-    lastReviewed: R,
+    lastReviewed: "2026-12-24",
     aliases: ["Seoul", "Jeju"],
   },
   {
@@ -209,11 +209,11 @@ export const CHINA_DESTINATIONS: DestinationRule[] = [
     region: "Southeast Asia",
     base: "visa-free",
     days: 14,
-    note: "Since 16 Jan 2026 Chinese nationals can enter visa-free for 14 days (tourism or business, non-extendable), only via Manila (NAIA) or Mactan-Cebu airports. Need a passport valid 6+ months, a confirmed hotel booking, a return or onward ticket and no derogatory immigration record. Transit needs a visa. With a valid US, Schengen, Japan, Australia or Canada visa you can instead get 7 days at any port.",
+    note: "From 16 Jan 2026 to 15 Jan 2028 Chinese nationals can enter visa-free for 14 days (tourism or business, non-extendable), only via Manila (NAIA) or Mactan-Cebu airports. Need a passport valid 6+ months, a hotel booking, a return or onward ticket and no derogatory immigration record. Transit needs a visa. A valid US, Schengen, Japan, Australia or Canada visa instead gives 7 days at any port.",
     source: "https://evisa.gov.ph/page/policy",
     sourceLabel:
-      "Department of Foreign Affairs of the Philippines — eVisaPH portal (visa policy for Chinese nationals)",
-    lastReviewed: R,
+      "Department of Foreign Affairs of the Philippines — eVisaPH portal (visa policy for Chinese nationals); extension to 15 Jan 2028 from the department's statement of 22 Nov 2026, as reported by the Manila Bulletin",
+    lastReviewed: "2026-12-24",
   },
 
   // South Asia
@@ -523,12 +523,12 @@ export const CHINA_DESTINATIONS: DestinationRule[] = [
     region: "South America",
     base: "visa-free",
     days: 30,
-    note: "Temporary visa waiver for Chinese ordinary passports from 11 May 2026, in effect until 31 Dec 2026 for now: up to 30 days, non-extendable; multiple entries allowed, but no more than 30 days in total within a year counted from first entry. Covers tourism, business, transit and artistic or sports activities, not work. Longer stays need a visa via e-Consular.",
+    note: "Temporary visa waiver for Chinese ordinary passports from 11 May 2026, extended to 31 Dec 2028: up to 30 days, non-extendable; multiple entries allowed, but no more than 30 days in total within a year counted from first entry. Covers tourism, business, transit and artistic or sports activities, not work. Longer stays need a visa via e-Consular.",
     source:
       "https://www.gov.br/mre/pt-br/consulado-toquio/english/news/new-visa-rules-for-chinese-citizens",
     sourceLabel:
-      "Ministry of Foreign Affairs of Brazil (Itamaraty) — consular notice on visa rules for Chinese citizens, 12 May 2026",
-    lastReviewed: R,
+      "Ministry of Foreign Affairs of Brazil (Itamaraty) — consular notice on visa rules for Chinese citizens, 12 May 2026; extension to 31 Dec 2028 from the joint note of the Tourism and Foreign Affairs ministries, 1 Dec 2026 (gov.br/turismo)",
+    lastReviewed: "2026-12-24",
   },
   {
     code: "AR",

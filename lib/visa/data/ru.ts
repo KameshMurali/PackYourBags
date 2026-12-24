@@ -524,10 +524,10 @@ export const RUSSIA_DESTINATIONS: DestinationRule[] = [
     region: "East Asia",
     base: "eta",
     days: 60,
-    note: "Russian ordinary passport holders can stay up to 60 days without a visa (2014 agreement; not for employment, residence or study) but need an approved K-ETA before boarding: Russia is not on the list of nationalities temporarily exempt from K-ETA until 31 Dec 2026. Apply only on the official site, k-eta.go.kr.",
+    note: "Russian ordinary passport holders can stay up to 60 days without a visa (2014 agreement; not for employment, residence or study) but need an approved K-ETA before boarding: Russia is not on the list of nationalities temporarily exempt from K-ETA until 31 Dec 2027. Apply only on the official site, k-eta.go.kr.",
     source: "https://www.mofa.go.kr/eng/brd/m_5676/view.do?seq=313139",
     sourceLabel: "Ministry of Foreign Affairs of Korea — ROK-Russia visa abolition agreement (60 days); K-ETA requirement and the temporary-exemption list from MOFA's K-ETA notice and the official K-ETA site",
-    lastReviewed: R,
+    lastReviewed: "2026-12-24",
   },
   {
     code: "JP",
