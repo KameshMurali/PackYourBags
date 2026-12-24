@@ -113,6 +113,7 @@ export function resolveRules(
       let effectiveDays = rule.days;
       let effectiveNote = rule.note;
       let unlocks: CredentialUnlock[] | undefined;
+      let cited: Pick<DestinationRule, "source" | "sourceLabel" | "lastReviewed"> = rule;
 
       for (const override of rule.overrides ?? []) {
         const matched: CredentialUnlock[] = [];
@@ -129,6 +130,14 @@ export function resolveRules(
           effectiveDays = override.days;
           effectiveNote = override.note ?? rule.note;
           unlocks = matched;
+          cited =
+            override.source && override.lastReviewed
+              ? {
+                  source: override.source,
+                  sourceLabel: override.sourceLabel,
+                  lastReviewed: override.lastReviewed,
+                }
+              : rule;
         }
       }
 
@@ -137,6 +146,10 @@ export function resolveRules(
         effective,
         effectiveDays,
         effectiveNote,
+        // Link the page that states the rule being shown, which for an unlock may not be the base rule's.
+        source: cited.source,
+        sourceLabel: cited.sourceLabel,
+        lastReviewed: cited.lastReviewed,
         unlockedBy: unlocks?.map((u) => u.code),
         unlocks,
         guide: guideKeyFor(rule.code, rule.guide, effective),

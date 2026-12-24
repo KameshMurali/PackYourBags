@@ -8,8 +8,8 @@
 // not be confirmed from an official page is deliberately absent: the app then shows an honest
 // "not yet verified" card instead of a guess.
 // Fees, processing times and stay lengths are included only where an official page states them.
-// No overrides: none of the cited pages states an easier rule for holders of another country's visa
-// or residence permit, or for UAE residents.
+// Easier rules for holders of another country's visa or residence permit are in shared-unlocks.ts.
+// The South Korea and Schengen notes were updated on 2026-12-24 (K-ETA, EES and ETIAS dates).
 
 import type { DestinationRule } from "../types";
 
@@ -49,9 +49,9 @@ export const UNITED_STATES_DESTINATIONS: DestinationRule[] = [
     region: "Europe",
     base: "visa-free",
     days: 90,
-    note: "No visa for stays of up to 90 days in any 180-day period across the whole Schengen area. You can enter as many times as you like but may stay only 90 days in total in any 180. ETIAS is not yet in operation: the official ETIAS site says no applications are being collected and the EU will announce a start date several months ahead.",
+    note: "No visa for stays of up to 90 days in any 180-day period across the whole Schengen area. The Entry/Exit System records your photo and fingerprints instead of stamping passports. ETIAS, the EU's pre-travel authorisation, is not in operation and no applications are open: the Commission plans to start it in April to June 2027, optional for the first 6 months.",
     source: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R1806",
-    sourceLabel: "Regulation (EU) 2018/1806, Annex II (EUR-Lex): United States exempt for 90 days in any 180; 90/180 rule from the European Commission; ETIAS status from the EU's official ETIAS website (travel-europe.europa.eu)",
+    sourceLabel: "Regulation (EU) 2018/1806, Annex II (EUR-Lex): United States exempt for 90 days in any 180; 90/180 rule from the European Commission; ETIAS and EES status from the European Commission (home-affairs.ec.europa.eu; COM(2026) 682, 1 Dec 2026)",
     lastReviewed: R,
   },
   {
@@ -101,9 +101,9 @@ export const UNITED_STATES_DESTINATIONS: DestinationRule[] = [
     region: "East Asia",
     base: "visa-free",
     days: 90,
-    note: "No visa for up to 90 days for tourism, business meetings, conferences or visiting family; extension of stay is not permitted. US citizens are temporarily exempt from the K-ETA until 31 Dec 2026; after that date a K-ETA is normally required unless Korea extends the exemption again.",
+    note: "No visa for up to 90 days for tourism, business meetings, conferences or visiting family; extension of stay is not permitted. US citizens are temporarily exempt from the K-ETA until 31 Dec 2027; after that date a K-ETA is normally required unless Korea extends the exemption again.",
     source: "https://overseas.mofa.go.kr/us-newyork-en/wpge/m_23502/contents.do",
-    sourceLabel: "Consulate General of the Republic of Korea in New York (Ministry of Foreign Affairs); K-ETA exemption to 31 Dec 2026 from the official K-ETA website (k-eta.go.kr)",
+    sourceLabel: "Consulate General of the Republic of Korea in New York (Ministry of Foreign Affairs); K-ETA exemption to 31 Dec 2027 from the Korean Embassy in Canada, notice of 24 Nov 2026 (mofa.go.kr)",
     lastReviewed: R,
   },
   {

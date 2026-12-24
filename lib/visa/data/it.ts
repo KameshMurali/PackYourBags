@@ -11,8 +11,8 @@
 // Italy is an EU and Schengen member, so Italian citizens have free movement in the EU:
 // SCHENGEN, IE and CY are visa-free on that basis (no 90/180-day limit), with a travel document.
 // ETIAS is not relevant to EU citizens and is not mentioned.
-// Only one override: the Canadian eTA exemption for US permanent residents. No page checked states
-// an easier rule for holders of other visas or for UAE residents.
+// Easier rules for holders of another country's visa or residence permit are in shared-unlocks.ts;
+// the Canadian eTA exemption for US permanent residents is kept here.
 
 import type { DestinationRule } from "../types";
 
@@ -253,9 +253,9 @@ export const ITALY_DESTINATIONS: DestinationRule[] = [
     base: "visa-free",
     days: 90,
     fee: "USD 7 to 8 if you choose to apply for a K-ETA voluntarily",
-    note: "No visa for tourism or unpaid activities (such as conferences) of under 90 days; you may be asked for a return ticket. Italy is temporarily exempt from the K-ETA until 31 Dec 2026 (the K-ETA form shows 'K-ETA Exempt'); after that a K-ETA is normally required unless the exemption is extended. A voluntary K-ETA can replace the arrival card. Paid work needs a C-4 visa.",
+    note: "No visa for tourism or unpaid activities (such as conferences) of under 90 days; you may be asked for a return ticket. Italy is temporarily exempt from the K-ETA until 31 Dec 2027 (the K-ETA form shows 'K-ETA Exempt'); after that a K-ETA is normally required unless the exemption is extended. A voluntary K-ETA can replace the arrival card. Paid work needs a C-4 visa.",
     source: `${VS}/KOR`,
-    sourceLabel: `${MAECI} — South Korea; K-ETA exemption and voluntary fee also in the notice of the Embassy of the Republic of Korea in Italy, 23 Dec 2025 (overseas.mofa.go.kr)`,
+    sourceLabel: `${MAECI} — South Korea; K-ETA exemption and voluntary fee also in the notice of the Embassy of the Republic of Korea in Italy, 23 Dec 2025 (overseas.mofa.go.kr); extension to 31 Dec 2027 for all currently exempt countries from the Korean Embassy in Canada, 24 Nov 2026 (mofa.go.kr)`,
     lastReviewed: R,
   },
   {
@@ -265,10 +265,10 @@ export const ITALY_DESTINATIONS: DestinationRule[] = [
     region: "East Asia",
     base: "visa-free",
     days: 30,
-    note: "Until 24:00 on 31 Dec 2026, holders of an Italian ordinary passport can enter visa-free for up to 30 days for business, tourism, family or friend visits, exchanges and visits, or transit. Other purposes need a visa in advance: none are issued at the border. Fill in the online Foreigner Arrival Card before arrival. Check the policy again if you travel after 31 Dec 2026.",
-    source: "https://it.china-embassy.gov.cn/ita/lstz/202512/t20251222_11780590.htm",
-    sourceLabel: `Embassy of the People's Republic of China in Italy — notice on extending the visa exemption policy (22 Dec 2025); arrival card and no-visa-at-border details from ${MAECI}`,
-    lastReviewed: R,
+    note: "Until 31 Dec 2028, holders of an Italian ordinary passport can enter visa-free for up to 30 days for business, tourism, family or friend visits, exchanges and visits, or transit. Other purposes need a visa in advance: none are issued at the border. Fill in the online Foreigner Arrival Card before arrival.",
+    source: "https://bio.visaforchina.cn/LON4_EN/tongzhigonggao/552365001604730919.html",
+    sourceLabel: `Chinese Visa Application Service Centre, London — notice extending the visa-free policy, Italy included (15 Dec 2026); arrival card and no-visa-at-border details from ${MAECI}`,
+    lastReviewed: "2026-12-24",
   },
   {
     code: "HK",

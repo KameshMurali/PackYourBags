@@ -192,25 +192,10 @@ export const PAKISTAN_DESTINATIONS: DestinationRule[] = [
     flag: "🇬🇪",
     region: "Caucasus",
     base: "visa-required",
-    note: "Visa required. A Georgian e-Visa needs a supporting document: a Schengen visa, a visa from any OECD member, or a Schengen or OECD residence permit. UAE residents can enter visa-free for 90 days with a UAE residence permit or multiple-entry visa valid for at least 1 year.",
+    note: "Visa required. A Georgian e-Visa needs a Schengen or OECD visa or residence permit, and holders of those can enter visa-free anyway. Otherwise apply at a Georgian embassy or consulate. Tourists need health and accident insurance of at least GEL 30,000.",
     source: "https://www.evisa.gov.ge/geovisa/countries/index.html",
     sourceLabel: "Georgia e-Visa portal (Ministry of Foreign Affairs of Georgia)",
-    lastReviewed: R,
-    overrides: [
-      {
-        visas: ["SCHENGEN", "US", "UK", "CA", "AU", "JP"],
-        residence: ["SCHENGEN", "US", "UK", "CA", "AU", "JP"],
-        category: "evisa",
-        note: "A Georgian e-Visa is open to Pakistani citizens holding a valid Schengen visa or a valid visa from any OECD member, or a valid Schengen or OECD residence permit (OECD members not selectable here also count).",
-      },
-      {
-        visas: ["AE"],
-        residence: ["AE"],
-        category: "visa-free",
-        days: 90,
-        note: "Visa-free for up to 90 days in any 180-day period, per the Embassy of Georgia in the UAE (uae.mfa.gov.ge). For Pakistani citizens the UAE visa must be multiple-entry and, like a residence permit (Emirates ID), valid for at least 1 year on the day you enter. Passport valid at least 90 days.",
-      },
-    ],
+    lastReviewed: "2026-12-24",
   },
   {
     code: "AM",
@@ -219,9 +204,9 @@ export const PAKISTAN_DESTINATIONS: DestinationRule[] = [
     region: "Caucasus",
     base: "visa-required",
     note: "Pakistan is on Armenia's list of nationalities that can apply for a visitor visa only at an Armenian embassy or consulate abroad and with an invitation. A temporary exemption (1 July 2026 to 1 July 2027) lets residents of the UAE, US, EU or Schengen countries and several Gulf states enter without a visa.",
-    source: "https://www.mfa.am/filemanager/consular/visa/2025/2025-12-30-LIST-OF-COUNTRIES-TEMPORARY-VISA-EXEMPTION.pdf",
+    source: "https://www.mfa.am/filemanager/consular/visa/2025/2026-06-30-LIST-OF-COUNTRIES-TEMPORARY-VISA-EXEMPTION.pdf",
     sourceLabel: "Ministry of Foreign Affairs of Armenia — temporary visa exemption list",
-    lastReviewed: R,
+    lastReviewed: "2026-12-24",
     overrides: [
       {
         residence: ["AE", "US", "SCHENGEN"],

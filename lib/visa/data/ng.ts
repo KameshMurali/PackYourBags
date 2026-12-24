@@ -141,7 +141,11 @@ export const NIGERIA_DESTINATIONS: DestinationRule[] = [
         residence: ["US", "UK", "SCHENGEN"],
         category: "evisa",
         days: 90,
-        note: "Nigerian passport holders with a US, UK or Schengen resident, business or tourist visa can get the eVisa (about USD 90.50) or a visa on arrival. On first use the visa must still be valid and carry an entry stamp from the issuing country; digital stamps are not accepted.",
+        note: "Tourist eVisa (about USD 90.50) with a valid US, UK or Schengen tourist or business visa already used to enter that country (carry the entry stamp; digital stamps are not accepted), or permanent residence, not a temporary permit, in the US, UK or an EU state. Apply before you travel rather than counting on a visa on arrival.",
+        source:
+          "https://cdn.mt.gov.sa/mtportal/mt-fe-production/content/policies-regulations/documents/tourism-regulations/Tourist-Visa-Regulations-En-V012.pdf",
+        sourceLabel: "Ministry of Tourism, Saudi Arabia — Tourist Visa Regulations; fee and stamp rule from Visit Saudi",
+        lastReviewed: "2026-12-24",
       },
     ],
   },

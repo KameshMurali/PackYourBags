@@ -64,13 +64,16 @@ export const CHINA_DESTINATIONS: DestinationRule[] = [
     source: "https://www.mofa.go.jp/j_info/visit/visa/topics/china.html",
     sourceLabel:
       "Ministry of Foreign Affairs of Japan — visa information for Chinese nationals; electronic visa rules from its JAPAN eVISA page (15 May 2026)",
-    lastReviewed: R,
+    lastReviewed: "2026-12-24",
     overrides: [
       {
-        residence: ["AE"],
+        residence: ["AE", "US", "UK", "CA", "AU"],
         category: "evisa",
         days: 90,
-        note: "Foreign nationals residing in the UAE can get a JAPAN eVISA for tourism (single entry, up to 90 days) through an accredited agency there. Air or sea arrival only; an interview may be requested (MOFA Japan, 15 May 2026).",
+        note: "People living in the UAE, US, UK, Canada or Australia can get a JAPAN eVISA for tourism (single entry, up to 90 days); from the UAE, through an accredited agency. Air or sea arrival only; an interview may be requested (MOFA Japan, 15 May 2026).",
+        source: "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+        sourceLabel: "Ministry of Foreign Affairs of Japan — JAPAN eVISA (list as of 15 May 2026)",
+        lastReviewed: "2026-12-24",
       },
     ],
   },

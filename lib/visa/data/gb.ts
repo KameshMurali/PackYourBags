@@ -8,9 +8,9 @@
 // then shows an honest "not yet verified" card instead of a guess.
 // Fees, processing times and stay lengths are included only where an official page states them.
 // GOV.UK entry-requirements pages are for people travelling on a full "British citizen" passport.
-// No overrides: none of the cited pages states an easier rule for holders of a US, Schengen,
-// Canadian, Australian or Japanese visa, or for UAE residents, except the Canadian eTA exemption
-// for US permanent residents.
+// Easier rules for holders of another country's visa or residence permit are in shared-unlocks.ts;
+// the Canadian eTA exemption for US permanent residents is kept here.
+// The South Korea, China and Schengen notes were updated on 2026-12-24 (K-ETA, visa-free and ETIAS dates).
 
 import type { DestinationRule } from "../types";
 
@@ -26,9 +26,9 @@ export const UNITED_KINGDOM_DESTINATIONS: DestinationRule[] = [
     region: "Europe",
     base: "visa-free",
     days: 90,
-    note: "Visa-free for up to 90 days in any 180-day period across the whole Schengen area (tourism, family visits, business meetings, short study). Passport must be under 10 years old and valid 3+ months after you leave. EES biometric registration applies (free). ETIAS is not yet in operation: the EU says no applications are open and will announce a start date months ahead.",
+    note: "Visa-free for up to 90 days in any 180-day period across the whole Schengen area (tourism, family visits, business meetings, short study). Passport must be under 10 years old and valid 3+ months after you leave. EES biometric registration applies (free). ETIAS isn't in operation yet: the Commission plans April to June 2027, optional for the first 6 months.",
     source: "https://www.gov.uk/foreign-travel-advice/spain/entry-requirements",
-    sourceLabel: `${FCDO} — Schengen rules (same on all 29 members' pages); ETIAS status from the EU's official ETIAS site`,
+    sourceLabel: `${FCDO} — Schengen rules (same on all 29 members' pages); ETIAS status from the European Commission (COM(2026) 682, 1 Dec 2026)`,
     lastReviewed: R,
   },
   {
@@ -247,9 +247,9 @@ export const UNITED_KINGDOM_DESTINATIONS: DestinationRule[] = [
     region: "East Asia",
     base: "visa-free",
     days: 90,
-    note: "Visa-free for up to 90 days for tourism or short business trips; you need an onward or return ticket. British nationals are temporarily exempt from K-ETA until 31 Dec 2026; after that date a K-ETA is normally required before departure. A free e-Arrival card can be submitted online within 72 hours before arrival (paper form also accepted).",
+    note: "Visa-free for up to 90 days for tourism or short business trips; you need an onward or return ticket. British nationals are temporarily exempt from K-ETA until 31 Dec 2027; after that date a K-ETA is normally required before departure. A free e-Arrival card can be submitted online within 72 hours before arrival (paper form also accepted).",
     source: "https://www.gov.uk/foreign-travel-advice/south-korea/entry-requirements",
-    sourceLabel: FCDO,
+    sourceLabel: `${FCDO}; K-ETA exemption to 31 Dec 2027 from the Korean Embassy in Canada, notice of 24 Nov 2026 (mofa.go.kr)`,
     lastReviewed: R,
   },
   {
@@ -259,10 +259,10 @@ export const UNITED_KINGDOM_DESTINATIONS: DestinationRule[] = [
     region: "East Asia",
     base: "visa-free",
     days: 30,
-    note: "Until 31 Dec 2026, holders of a standard 'British citizen' passport can enter visa-free for up to 30 days for business, tourism, family visits or transit. Work, study, journalism or stays over 30 days need a visa in advance. Passport valid 6+ months with 2 blank pages. Check the policy again if you travel after 31 Dec 2026.",
+    note: "Until 31 Dec 2028, holders of a standard 'British citizen' passport can enter visa-free for up to 30 days for business, tourism, family visits or transit. Work, study, journalism or stays over 30 days need a visa in advance. Passport valid 6+ months with 2 blank pages.",
     source: "https://www.gov.uk/foreign-travel-advice/china/entry-requirements",
     sourceLabel: FCDO,
-    lastReviewed: R,
+    lastReviewed: "2026-12-24",
   },
   {
     code: "HK",

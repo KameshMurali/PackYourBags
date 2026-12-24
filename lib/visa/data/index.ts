@@ -12,10 +12,11 @@ import { NIGERIA_DESTINATIONS } from "./ng";
 import { PHILIPPINES_DESTINATIONS } from "./ph";
 import { PAKISTAN_DESTINATIONS } from "./pk";
 import { RUSSIA_DESTINATIONS } from "./ru";
+import { withSharedUnlocks } from "./shared-unlocks";
 import { SOUTH_AFRICA_DESTINATIONS } from "./za";
 import { UNITED_STATES_DESTINATIONS } from "./us";
 
-export const DATASETS: Readonly<Record<string, readonly DestinationRule[]>> = {
+const OWN_RECORDS: Record<string, readonly DestinationRule[]> = {
   IN: [...INDIA_DESTINATIONS, ...INDIA_EXTRA_DESTINATIONS],
   PK: PAKISTAN_DESTINATIONS,
   PH: PHILIPPINES_DESTINATIONS,
@@ -28,3 +29,7 @@ export const DATASETS: Readonly<Record<string, readonly DestinationRule[]>> = {
   CN: CHINA_DESTINATIONS,
   ZA: SOUTH_AFRICA_DESTINATIONS,
 };
+
+export const DATASETS: Readonly<Record<string, readonly DestinationRule[]>> = Object.fromEntries(
+  Object.entries(OWN_RECORDS).map(([passport, rules]) => [passport, withSharedUnlocks(passport, rules)]),
+);

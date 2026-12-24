@@ -141,6 +141,13 @@ function ruleProblems(passport: string, rule: DestinationRule): string[] {
       push(CREDENTIAL_CODES.includes(code) ? null : `${where}: unknown credential ${String(code)}`);
     }
     push(daysProblem(o.days));
+    push(
+      Boolean(o.source) === Boolean(o.lastReviewed)
+        ? null
+        : `${where}: source and lastReviewed must be set together`,
+    );
+    if (o.source !== undefined) push(httpsProblem(o.source));
+    if (o.lastReviewed !== undefined) push(dateProblem(o.lastReviewed));
     if (o.note !== undefined) {
       push(o.note.trim() ? null : `${where}: empty note`);
       push(o.note.length <= 400 ? null : `${where}: note longer than 400 characters`);

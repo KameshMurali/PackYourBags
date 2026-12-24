@@ -459,8 +459,13 @@ export const SOUTH_AFRICA_DESTINATIONS: DestinationRule[] = [
     overrides: [
       {
         visas: ["SCHENGEN", "UK", "US", "CA", "AU", "JP"],
+        residence: ["AE", "SCHENGEN", "US", "UK", "CA", "AU", "JP"],
         category: "evisa",
-        note: "The eVisa portal's checker sends South African ordinary-passport holders with a valid visa from Schengen, the UK, US, Canada, Australia, Japan (also Ireland, New Zealand or Norway) to submit an eVisa application. Check the portal for the conditions your visa must meet.",
+        days: 30,
+        note: "eVisa (single entry, 30-day stay) with a residence permit valid 180+ days from the UAE, EU, US, UK, Canada, Australia, Japan, Norway, Switzerland or New Zealand, or a non-electronic, multiple-entry visa valid 90+ days from the Schengen area, US, UK, Canada, Australia, Japan, Ireland, Norway or New Zealand.",
+        source: "https://www.acces-maroc.ma/assets/docs/Conditions%20utilisation%20eVisa%20-%20An.pdf",
+        sourceLabel: "Ministry of Foreign Affairs of Morocco — eVisa conditions (Accès Maroc)",
+        lastReviewed: "2026-12-24",
       },
     ],
   },
@@ -527,10 +532,13 @@ export const SOUTH_AFRICA_DESTINATIONS: DestinationRule[] = [
     lastReviewed: R,
     overrides: [
       {
-        residence: ["US", "UK", "CA", "AE"],
+        residence: ["US", "UK", "CA", "AE", "AU"],
         category: "evisa",
         days: 90,
-        note: "People living in this country can apply for a single-entry short-term tourism visa on the JAPAN eVISA website (the Embassy of Japan lists the US, UK, Canada and UAE, among others). Tourism only: not for business, academic activity or visiting relatives. Show the 'Visa issuance notice' on screen at the departure airport; printouts and screenshots are not accepted.",
+        note: "People living in this country can apply for a single-entry short-term tourism visa on the JAPAN eVISA website (Japan's list includes the US, UK, Canada, Australia and UAE, among others). Tourism only: not for business, academic activity or visiting relatives. Show the 'Visa issuance notice' on screen at the departure airport; printouts and screenshots are not accepted.",
+        source: "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+        sourceLabel: "Ministry of Foreign Affairs of Japan — JAPAN eVISA (list as of 15 May 2026)",
+        lastReviewed: "2026-12-24",
       },
     ],
   },
@@ -543,9 +551,9 @@ export const SOUTH_AFRICA_DESTINATIONS: DestinationRule[] = [
     days: 30,
     fee: "KRW 10,000 (about USD 7 to 8)",
     processingTime: "Generally within 72 hours",
-    note: "No visa for up to 30 days, but you need an approved K-ETA before you fly: South Africa is on the K-ETA eligible list and not among the countries temporarily exempt until 31 December 2026. Apply only on k-eta.go.kr or the K-ETA app. Travellers aged 17 or under, or 65 or over on the day of entry, don't need to apply.",
+    note: "No visa for up to 30 days, but you need an approved K-ETA before you fly: South Africa is on the K-ETA eligible list and not among the countries temporarily exempt until 31 December 2027. Apply only on k-eta.go.kr or the K-ETA app. Travellers aged 17 or under, or 65 or over on the day of entry, don't need to apply.",
     source: "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
-    sourceLabel: "Korea Immigration Service (Ministry of Justice) — official K-ETA site; temporary-exemption list from the Ministry of Foreign Affairs of Korea",
+    sourceLabel: "Korea Immigration Service (Ministry of Justice) — official K-ETA site; temporary-exemption list from the Ministry of Foreign Affairs of Korea, extended to 31 Dec 2027 by its notice of 24 Nov 2026",
     lastReviewed: R,
   },
 ];

@@ -38,6 +38,11 @@ export type Override = {
   days?: number;
   /** Conditions in plain words (validity, "must have been used", entry points…). */
   note?: string;
+  /** Where this unlock was checked, when it isn't the destination record's own `source`. */
+  source?: string;
+  sourceLabel?: string;
+  /** ISO date the unlock was last checked against `source`. Set together with `source`. */
+  lastReviewed?: string;
 };
 
 export type DestinationRule = {

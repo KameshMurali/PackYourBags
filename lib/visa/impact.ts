@@ -1,8 +1,8 @@
 // A sentence about what a traveller's residence and held visas changed.
 //
 // Without it the explorer goes quiet when they change nothing. That is the normal case for
-// passports that already travel almost everywhere (no rule for a US, UK or Italian passport
-// depends on where you live or which visas you hold), and a quiet page looks like a broken control.
+// passports that already travel almost everywhere (few rules for a US, UK or Italian passport
+// depend on where you live or which visas you hold), and a quiet page looks like a broken control.
 
 import { summarise } from "./engine";
 import { describeUnlocks } from "./format";

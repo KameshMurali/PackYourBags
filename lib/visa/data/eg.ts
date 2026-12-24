@@ -153,9 +153,9 @@ export const EGYPT_DESTINATIONS: DestinationRule[] = [
     region: "Caucasus",
     base: "evisa",
     note: "Egypt is not on Armenia's visa-free list or on its list of nationalities that can only apply at an Armenian mission with an invitation, so apply for an e-Visa at evisa.mfa.am. A temporary exemption (1 July 2026 to 1 July 2027) lets Egyptians with a residence permit from the UAE, US, EU or Schengen states, or from Gulf states, enter without a visa.",
-    source: "https://www.mfa.am/filemanager/consular/visa/2025/2025-12-30-LIST-OF-COUNTRIES-TEMPORARY-VISA-EXEMPTION.pdf",
+    source: "https://www.mfa.am/filemanager/consular/visa/2025/2026-06-30-LIST-OF-COUNTRIES-TEMPORARY-VISA-EXEMPTION.pdf",
     sourceLabel: "Ministry of Foreign Affairs of Armenia — temporary visa exemption list; visa page at mfa.am/en/visa",
-    lastReviewed: R,
+    lastReviewed: "2026-12-24",
     overrides: [
       {
         residence: ["AE", "US", "SCHENGEN"],
@@ -171,10 +171,10 @@ export const EGYPT_DESTINATIONS: DestinationRule[] = [
     flag: "🇦🇿",
     region: "Caucasus",
     base: "visa-required",
-    note: "Visa required before travel. Egypt is not on Azerbaijan's visa-free list or its list of nationalities that can get a visa at the airport, and the Embassy of Azerbaijan in Cairo takes visa applications (online form at visaapplication.mfa.gov.az). Check evisa.gov.az to see whether Egypt qualifies for the ASAN e-Visa; this could not be confirmed.",
-    source: "https://cairo.mfa.gov.az/en/category/visa",
-    sourceLabel: "Embassy of Azerbaijan in Egypt (Ministry of Foreign Affairs of Azerbaijan)",
-    lastReviewed: R,
+    note: "Visa required before travel. Egypt is on neither Azerbaijan's visa-free list nor its ASAN e-visa list, so apply at the Embassy of Azerbaijan in Cairo (online form at visaapplication.mfa.gov.az). UAE residents can get a visa at the airport instead.",
+    source: "https://evisa.gov.az/en/countries",
+    sourceLabel: "ASAN Visa portal, Azerbaijan — countries eligible for the e-visa; how to apply from the Embassy of Azerbaijan in Cairo",
+    lastReviewed: "2026-12-24",
   },
 
   // Middle East
@@ -218,10 +218,10 @@ export const EGYPT_DESTINATIONS: DestinationRule[] = [
     flag: "🇸🇦",
     region: "Middle East",
     base: "visa-required",
-    note: "Egypt is not among the 68 countries eligible for the Saudi tourist eVisa; the official portal tells other nationalities to contact the nearest Saudi embassy. Umrah and Hajj visas are issued through the Ministry of Hajj and Umrah (Nusuk platform). The conditions for US, UK or Schengen visa holders could not be confirmed, so they are not applied here.",
+    note: "Egypt is not among the 68 countries eligible for the Saudi tourist eVisa; the official portal tells other nationalities to contact the nearest Saudi embassy. Umrah and Hajj visas are issued through the Ministry of Hajj and Umrah (Nusuk platform).",
     source: "https://visa.visitsaudi.com/",
     sourceLabel: "Saudi eVisa portal (Saudi Tourism Authority, official tourist visa website)",
-    lastReviewed: R,
+    lastReviewed: "2026-12-24",
     aliases: ["Makkah", "Mecca", "Madinah", "Medina", "Riyadh", "Jeddah", "Umrah", "Hajj"],
   },
   {
